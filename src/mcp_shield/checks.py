@@ -566,3 +566,14 @@ def audit_tools(tools):
         findings += check_input_schema(tool)
     findings += check_name_shadowing(tools)
     return findings
+
+# Additional well-known token formats (issue #2). Appended to
+# SECRET_VALUE_PATTERNS so the secret-in-env check flags a fake sample
+# of each format as a live credential, like the patterns above.
+# Stripe live keys are sk_live_... / rk_live_... (24+ characters).
+SECRET_VALUE_PATTERNS += [
+    (re.compile(r"(?:sk|rk)_live_[A-Za-z0-9]{24,}"), "Stripe live key (sk_live_...)"),
+    (re.compile(r"glpat-[A-Za-z0-9_-]{20,}"), "GitLab personal access token"),
+    (re.compile(r"npm_[A-Za-z0-9]{36,}"), "npm access token (npm_...)"),
+    (re.compile(r"pypi-[A-Za-z0-9_-]{20,}"), "PyPI API token (pypi-...)"),
+]
