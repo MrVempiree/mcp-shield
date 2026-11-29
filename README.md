@@ -1,6 +1,8 @@
 # mcp-shield
 
-[![codecov](https://codecov.io/gh/gravion-ux/mcp-shield/branch/main/graph/badge.svg)](https://codecov.io/gh/gravion-ux/mcp-shield)
+> **Fork — original by Priyanshu Kumar Thakur ([@gravion-ux](https://github.com/gravion-ux)).** This repository is a fork of [gravion-ux/mcp-shield](https://github.com/gravion-ux/mcp-shield); the original author retains copyright (see [LICENSE](LICENSE)).
+
+[![codecov](https://codecov.io/gh/MrVempiree/mcp-shield/branch/main/graph/badge.svg)](https://codecov.io/gh/MrVempiree/mcp-shield)
 
 **A defensive security auditor for MCP (Model Context Protocol) servers.**
 
