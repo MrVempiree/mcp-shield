@@ -37,10 +37,14 @@ the server. That creates a distinctive threat surface:
 ## Install
 
 ```bash
-pip install -e .        # from a clone of this repo
+git clone https://github.com/MrVempiree/mcp-shield.git
+cd mcp-shield
+pip install -e .
 ```
 
-Requires Python 3.9+. No third-party packages.
+Requires Python 3.9+. No third-party packages. `mcp-shield` is **not**
+published on PyPI, so install it from a clone of this repo as above
+(or `pip install git+https://github.com/MrVempiree/mcp-shield.git`).
 
 ## Usage
 
@@ -112,10 +116,13 @@ config and its generated report.
 ```yaml
 - name: Audit MCP configuration
   run: |
-    pip install mcp-shield  # or: pip install -e .
+    pip install git+https://github.com/MrVempiree/mcp-shield.git
     mcp-shield audit --config mcp-config.json --tools tools.json --fail-on high
     mcp-shield check --config mcp-config.json --tools tools.json --baseline mcp-baseline.json
 ```
+
+(`mcp-shield` is not on PyPI — install it from this repo's source, as
+above, or clone it and run `pip install -e .`.)
 
 A working workflow for this repository itself lives in
 [`.github/workflows/ci.yml`](.github/workflows/ci.yml).
