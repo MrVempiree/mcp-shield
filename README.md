@@ -2,8 +2,6 @@
 
 > **Fork — original by Priyanshu Kumar Thakur ([@gravion-ux](https://github.com/gravion-ux)).** This repository is a fork of [gravion-ux/mcp-shield](https://github.com/gravion-ux/mcp-shield); the original author retains copyright (see [LICENSE](LICENSE)).
 
-[![codecov](https://codecov.io/gh/MrVempiree/mcp-shield/branch/main/graph/badge.svg)](https://codecov.io/gh/MrVempiree/mcp-shield)
-
 **A defensive security auditor for MCP (Model Context Protocol) servers.**
 
 `mcp-shield` statically audits MCP server configurations and tool definitions
@@ -124,7 +122,7 @@ config and its generated report.
 (`mcp-shield` is not on PyPI — install it from this repo's source, as
 above, or clone it and run `pip install -e .`.)
 
-A working workflow for this repository itself lives in
+A workflow definition lives in
 [`.github/workflows/ci.yml`](.github/workflows/ci.yml).
 
 ## Development
