@@ -116,6 +116,11 @@ config and its generated report.
   run: |
     pip install git+https://github.com/MrVempiree/mcp-shield.git
     mcp-shield audit --config mcp-config.json --tools tools.json --fail-on high
+    # mcp-baseline.json is created once, from a config you have reviewed,
+    # with `mcp-shield pin --config mcp-config.json --tools tools.json
+    # --baseline mcp-baseline.json`, and committed to the repo. `check`
+    # then fails the build if a server update changes a tool, its schema,
+    # or a launch command. Without that committed file, `check` exits 2.
     mcp-shield check --config mcp-config.json --tools tools.json --baseline mcp-baseline.json
 ```
 
